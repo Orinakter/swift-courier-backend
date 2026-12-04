@@ -1,0 +1,146 @@
+enum UserRole {
+  SUPER_ADMIN
+  ADMIN
+  COURIER
+  CUSTOMER
+}
+
+enum UserStatus {
+  ACTIVE
+  SUSPENDED
+  DELETED
+}
+
+enum ApplicationStatus {
+  APPLIED
+  APPROVED
+  REJECTED
+}
+
+enum EmploymentStatus {
+  APPLIED
+  ACTIVE
+  INACTIVE
+  ON_LEAVE
+  SUSPENDED
+  RESIGNED
+  TERMINATED
+}
+
+enum AuthMethod {
+  CREDENTIALS
+  GOOGLE
+}
+
+enum LocationStatus {
+  CREATED
+  ONGOING
+  EXPIRED
+}
+
+enum ShipmentStatus {
+  CREATED
+  READY_FOR_PAYMENT
+  PENDING
+  ASSIGNED
+  PICKED_UP
+  IN_TRANSIT
+  OUT_FOR_DELIVERY
+  DELIVERED
+  DELIVERY_FAILED
+  RETURNED
+  CANCELLED
+}
+
+enum ShipmentType {
+  NEW
+  OLD
+}
+
+enum PaymentStatus {
+  PENDING
+  PAID
+  FAILED
+  CANCELLED
+}
+
+enum PaymentProvider {
+  STRIPE
+  BKASH
+}
+
+enum PaymentMethod {
+  CARD
+  BKASH
+  NAGAD
+  ROCKET
+  BANK
+}
+
+enum NotificationType {
+  SHIPMENT
+  PAYMENT
+  GENERAL
+  APPLICATION
+}
+
+enum CourierAvailability {
+  AVAILABLE
+  BUSY
+  OFFLINE
+  TERMINATED
+}
+
+// salary
+enum SalaryType {
+  FIXED
+  BASE_PLUS_DELIVERY
+}
+
+enum EarningType {
+  DELIVERY
+  BONUS
+  OTHER
+}
+
+enum PayrollStatus {
+  PENDING
+  PAID
+  CANCELLED
+}
+
+// audit enum
+enum AuditAction {
+  CREATED
+  UPDATE
+  DELETE
+  APPROVE
+  REJECT
+  ASSIGN
+  ACCEPT
+  PICKUP
+  IN_TRANSIT
+  OUT_FOR_DELIVERY
+  DELIVERED
+  DELIVERY_FAILED
+  CANCEL
+  PAYMENT
+  PAYROLL
+}
+
+enum AuditResource {
+  USER
+  EMPLOYEE
+  COURIER
+  CUSTOMER
+  SHIPMENT
+  ZONE
+  PAYMENT
+  PAYROLL
+  SALARY
+}
+
+enum AuditType {
+  CURRENT
+  OLD
+}

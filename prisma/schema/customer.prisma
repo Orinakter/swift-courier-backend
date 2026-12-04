@@ -1,0 +1,16 @@
+model Customer {
+  id               String    @id @default(uuid()) @db.Uuid
+  userId           String    @unique @db.Uuid
+  imageUrl         String?
+  imagePublicId    String?
+  timezone         String    @default("Asia/Dhaka")
+  country          String    @default("Bangladesh")
+  deletionDeadline DateTime?
+  deletedAt        DateTime?
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+  user             User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("customers")
+}
