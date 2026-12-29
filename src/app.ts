@@ -12,6 +12,9 @@ import { notFound } from "./app/middleware/notFound";
 
 const app: Application = express();
 
+// Trust Vercel / reverse-proxy headers for req.ip and rate limiting
+app.set("trust proxy", 1);
+
 // using helmet middleware
 app.use(
 	helmet({
